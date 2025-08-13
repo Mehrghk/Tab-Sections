@@ -1,0 +1,106 @@
+:root{
+    --clr-text-light:#ffffffff;
+    --clr-main:#22092C;
+    --clr-steps:#b3412f;
+    --clr-steps-active:#ffb1c8;
+}
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(45deg, #22092C 0%, #872341 40%, #BE3144 50%, #F05941 60%, #BE3144 70%, #872341 80%, #22092C 100%);
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 97.7vh;
+    color: var(--clr-text-light);
+}
+.contentDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    height: 450px;
+    background-color: var(--clr-main);
+    border-radius: 0px 0px 20px 20px;
+    box-shadow: 0px 5px 30px 0px var(--clr-main);
+}
+
+/* ************************************** */
+.tabs{
+    width: 90%;
+    height: 400px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+.tabs.active{
+    display: flex;
+}
+
+/* ************************************** */
+.videosDIv{
+    width: 20%;
+    height: 400px;
+    display: flex;
+}
+video{
+    width: 60%;
+} 
+.vidForStep3{
+    max-height: 400px;
+}
+/* *************************************** */
+.stepDiv{
+    width: 80%;
+    height: 30px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+}
+
+.step{
+    flex: 1;
+    cursor: pointer;
+    background: var(--clr-steps);
+    width: 33%;
+    height: 30px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.step > a{
+    text-decoration: none;
+    color: var(--clr-text-light);
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+.step.active > a{
+    color: var(--clr-steps-active);
+}
+.step.active{
+    background-color: var(--clr-main);
+    box-shadow: 0px -5px 30px 0px var(--clr-main);
+}
